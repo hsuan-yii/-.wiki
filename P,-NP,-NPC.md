@@ -1,4 +1,4 @@
-<img width="570" height="570" alt="image" src="https://github.com/user-attachments/assets/1969c0f4-8b51-4ef7-8a42-85eb91d828b8" />
+<img background="#000000" width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/270d188d-b731-4e99-88a7-3f664f744bcb" />
 
 ## P
 * 問題可以利用 deterministic algorithm，並在「多項式時間內」解決。
