@@ -1,13 +1,19 @@
 # 常見「圖（Graph）」相關演算法
 ## 一、圖的遍歷
 ### 1️⃣ DFS（Depth-First Search）
+> **Time complecity: Θ(V + E)**
 <img width="846" height="393" alt="image" src="https://github.com/user-attachments/assets/8323db50-613d-488a-ad7c-f5eded95d5bb" />
 
 ### 2️⃣ BFS（Breadth-First Search）
+> **Time complecity: O(V^2)或Θ(E log V))**
 <img width="830" height="407" alt="image" src="https://github.com/user-attachments/assets/3d66dea8-fb2f-4123-82ce-bed533d1151c" />
 
 ## 二、最短路徑（Shortest Path）
 ### 3️⃣ Dijkstra
+> **Time complecity: 
+(a) 用 Array（沒 heap）：O(V^2)
+(b) 用 Binary Heap（最常考）：Θ(E log V))**
+(c) 用 Fibonacci Heap：Θ(E + V log V)**
 <img width="587" height="296" alt="image" src="https://github.com/user-attachments/assets/8a69ea4e-6e5d-4364-b12f-6708e18e6f58" />
 
 ## 三、最小生成樹（MST）
