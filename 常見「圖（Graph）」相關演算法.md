@@ -1,4 +1,8 @@
 # 常見「圖（Graph）」相關演算法
+**Greedy = 用某個評分標準，選當下最好的**<br>
+<img width="397" height="340" alt="image" src="https://github.com/user-attachments/assets/9e47f69c-3b4b-4442-a8de-d6010cc60360" />
+
+
 ## 一、圖的遍歷
 ### 1️⃣ DFS（Depth-First Search）
 > **Time complecity: Θ(V + E)**
@@ -10,15 +14,18 @@
 
 ## 二、最短路徑（Shortest Path）
 ### 3️⃣ Dijkstra
-> **Time complecity: 
-(a) 用 Array（沒 heap）：O(V^2)
-(b) 用 Binary Heap（最常考）：Θ(E log V))**
-(c) 用 Fibonacci Heap：Θ(E + V log V)**
+* 非負的加權圖
+* 每次選擇「距離起點最近」的尚未處理節點
+> **Time complecity: <br>
+(a) 用 Array（沒 heap）：O(V^2)<br>
+(b) 用 Binary Heap（最常考）：Θ(E log V))**<br>
+(c) 用 Fibonacci Heap：Θ(E + V log V)**<br>
 <img width="587" height="296" alt="image" src="https://github.com/user-attachments/assets/8a69ea4e-6e5d-4364-b12f-6708e18e6f58" />
 
 ## 三、最小生成樹（MST）
 * 是一個無環圖，包含了所有原圖中的節點，並且連接這些節點的邊數正好是節點數減一。
 ### 6️⃣ Prim
+* 連接目前樹、權重最小的邊
 > 1. 初始化：首先，選擇一個起始節點，將其視為最小生成樹的一部分，同時初始化一個空的最小生成樹。
 > 2. 找到最小邊：在已經選中的節點和未選中的節點之間，選擇一條權重最小的邊，並將其添加到最小生成樹中。這個邊的一個端點必須是已選中的節點，另一個端點必須是未選中的節點。
 > 3. 重複步驟2：持續執行步驟2，直到最小生成樹包含了所有節點。<br>
@@ -26,6 +33,7 @@
 <img width="907" height="484" alt="image" src="https://github.com/user-attachments/assets/76009dda-b7d4-4da3-9561-ecb45c92a9e0" />
 
 ### 7️⃣ Kruskal
+* 全圖目前最小、不形成 cycle 的邊
 > 1. 初始化：首先，將所有的邊按照權重升序排序，同時初始化一個空的最小生成樹。
 > 2. 依次選擇最小權重的邊：從排序後的邊中選擇權重最小的邊，然後將其添加到最小生成樹中。
 > 3. 檢查是否形成循環：在添加新邊之後，檢查是否形成了循環。如果形成循環，則捨棄該邊，以確保生成樹的連通性，然後繼續選擇下一個最小權重的邊。
