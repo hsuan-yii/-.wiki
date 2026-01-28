@@ -24,3 +24,9 @@ Processor affinity 處理器親和性<br>
 mutually 雙方；互相
 exclusive 獨立
 modified to 修改為
+Breach 違反
+confidentiality 未授權「查看」
+unauthorized 未經授權
+spawn 產生
+separation 分離
+privileged instruction = 只有kernel mode才可執行的
