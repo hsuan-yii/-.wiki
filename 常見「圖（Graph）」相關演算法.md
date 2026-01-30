@@ -1,4 +1,3 @@
-# 常見「圖（Graph）」相關演算法
 **Greedy = 用某個評分標準，選當下最好的**<br>
 <img width="397" height="340" alt="image" src="https://github.com/user-attachments/assets/9e47f69c-3b4b-4442-a8de-d6010cc60360" />
 
