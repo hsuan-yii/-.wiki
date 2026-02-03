@@ -42,3 +42,5 @@ bottleneck 瓶頸<br>
 mitigate 減輕<br>
 refer to 參照<br>
 disparity 差距<br>
+Temporal Locality（時間局部性）<br>
+Spatial Locality（空間局部性）<br>
