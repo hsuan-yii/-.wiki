@@ -4,26 +4,26 @@
 * 提升多工效率： 讓多個程式可以同時載入實體記憶體中，且彼此互不干擾。
 * 主記憶體作為快取： 實質上是將 DRAM 當作硬碟（Secondary Storage）的快取。
 
-2. 位址轉換與 MMU
+## 2. 位址轉換與 MMU
 * CPU 產生的位址是虛擬位址（VA），必須轉換為實體位址（PA）才能從硬體存取資料。
 * MMU (Memory Management Unit)： 負責轉換位址的硬體。
 * 頁表 (Page Table)： 存放在記憶體中的對照表，記錄了虛擬頁面（Page）與實體框（Frame）的對應關係。
 * TLB (Translation Lookaside Buffer)： 為了加速轉換，MMU 內建的一個專門存放「常用頁表項」的快取。
 
-3. 分頁機制 (Paging)
+## 3. 分頁機制 (Paging)
 * 這是目前虛擬記憶體最主流的實現方式：
 * 頁面 (Page)： 虛擬記憶體被切割成的固定大小單位（通常是 4KB）。
 * 頁框 (Frame)： 實體記憶體被切割成的對等單位。
 * 外部碎裂 (External Fragmentation)： 透過分頁機制，資料可以散落在實體記憶體的任何位置，從而完全消除了外部碎裂。
 
-4. 缺頁中斷 (Page Fault)
+## 4. 缺頁中斷 (Page Fault)
 * 當 CPU 想要存取的資料不在實體記憶體（DRAM）中時：
 * MMU 發現頁表中的有效位元（Valid bit）為 0。
 * 觸發 Page Fault Trap。
 * 作業系統接管，去硬碟（Swap space）找到該資料。
 * 將資料載入空的 Frame 中，更新頁表，重新執行指令。
 
-5. 常見效能瓶頸：抖動 (Thrashing)
+## 5. 常見效能瓶頸：抖動 (Thrashing)
 * 定義： 當一個程序分配到的頁框（Frame）太少，導致它不斷地發生 Page Fault。
 * 現象： CPU 大部分的時間都在等待硬碟 I/O 搬運資料，而不是在執行指令，導致系統效能急劇下降。
 * 解決方案： 增加記憶體、減少多工程度（Multiprogramming degree），或是優化程式的局部性（Locality）。
