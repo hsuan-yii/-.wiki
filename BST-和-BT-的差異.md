@@ -35,17 +35,17 @@ n2 = degree-2 nodes<br>
 
 ***
 
-## 2️⃣ 滿二元樹（Full Binary Tree）：
+## 3️⃣ 滿二元樹（Full Binary Tree）：
 * 每個非葉節點恰好有兩個子節點。
 <img width="396" height="362" alt="image" src="https://github.com/user-attachments/assets/89cc20f7-27da-4e1c-b204-e4491f7b380e" />
 
-## 3️⃣ 完全二元樹（Complete Binary Tree）：
+## 4️⃣ 完全二元樹（Complete Binary Tree）：
 * 除了最底層外，每一層的節點都達到最大數；最底層的節點集中在左側。
 <img width="407" height="342" alt="image" src="https://github.com/user-attachments/assets/c455512b-e97f-47c5-8603-50e897411a1f" />
 
-## 4️⃣ 完美二元樹（Perfect Binary Tree）：
+## 5️⃣ 完美二元樹（Perfect Binary Tree）：
 * 是一個滿二元樹，且所有葉節點深度相同；節點數 = $2^{(h+1)} – 1$ ， $h$ 為高度。
 <img width="403" height="402" alt="image" src="https://github.com/user-attachments/assets/0de3841b-8189-40a7-a82b-8134fee77fc1" />
 
-## 5️⃣ 平衡二元樹（Balanced Binary Tree）：
+## 6️⃣ 平衡二元樹（Balanced Binary Tree）：
 * 任一節點的兩個子樹高度差不超過 1。如：AVL 樹（Adelson‑Velsky and Landis Tree）、紅黑樹（Red‑Black Tree）。
