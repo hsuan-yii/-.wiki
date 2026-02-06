@@ -1,4 +1,6 @@
 
+<img width="1124" height="354" alt="image" src="https://github.com/user-attachments/assets/1582bb3b-f346-4210-a392-fddadabb28d3" />
+
 ## 1️⃣ Binary Tree（BT，二元樹）
 ### 結構規則：
 * 每個節點最多兩個子節點（左、右）
