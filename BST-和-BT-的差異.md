@@ -1,4 +1,4 @@
-# BST 和 BT 的差異
+
 ## 1️⃣ Binary Tree（BT，二元樹）
 ### 結構規則：
 * 每個節點最多兩個子節點（左、右）
@@ -14,9 +14,9 @@
 最多點：(2^ $h$ ) -1<br>
 最少點： $h$ <br>
 
-> * n0 = leves<br>
-> n2 = degree-2 nodes<br>
-> **n0 = n2 + 1**<br>
+* n0 = leves<br>
+n2 = degree-2 nodes<br>
+**n0 = n2 + 1**<br>
 
 ### 用途：
 * 表示結構（例如運算式樹、語法樹）
