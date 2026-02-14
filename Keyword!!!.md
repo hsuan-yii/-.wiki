@@ -46,3 +46,6 @@ Temporal Locality（時間局部性）<br>
 Spatial Locality（空間局部性）<br>
 Homeomorphic 同胚 = 「增加」或「減少」度數為 2 的頂點，讓兩個圖在結構本質上保持一致。<br>
 asymptotically 漸進
+ADT(Abstract Data Type) 抽象化資料型別
+palindrome 回文
+
